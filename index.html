@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calendar App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Calendar Section -->
+        <div class="calendar-section">
+            <div class="header">
+                <button id="prev-month">&lt; Prev</button>
+                <h2 id="month-year"></h2>
+                <button id="next-month">Next &gt;</button>
+            </div>
+            <div class="weekdays">
+                <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+            </div>
+            <div class="days" id="days"></div>
+        </div>
+
+        <!-- Task Management Section -->
+        <div class="task-section">
+            <h3 id="selected-date-display">Select a date</h3>
+            <form id="task-form">
+                <input type="text" id="task-input" placeholder="Add a new task..." required disabled>
+                <button type="submit" id="add-task-btn" disabled>Add</button>
+            </form>
+            <ul id="task-list">
+                <li class="empty-state">Click on a date to view or add tasks.</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
